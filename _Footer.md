@@ -1,1 +1,1 @@
-Copyright © 2020–2021 Sadv1r
+© 2021 Sadv1r

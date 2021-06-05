@@ -39,8 +39,3 @@
 1. Put cursor on property vault
 2. Run [intention action](https://www.jetbrains.com/help/idea/intention-actions.html#apply-intention-actions) `Change vault value password` (Click the bulb icon (or press `Alt` + `Enter`) and select an action from the list)
 3. Provide old encryption password and new password two times and press `OK` or `Enter`
-
-# Any vault
-## How to add [Vault ID label](https://docs.ansible.com/ansible/2.8/user_guide/vault.html#labelling-vaults)
-1. Change Vault version to 1.2 (if not)
-2. Add vault id label 
